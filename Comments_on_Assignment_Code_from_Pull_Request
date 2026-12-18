@@ -1,0 +1,8 @@
+#Strong Points of Zane's Assignment:
+
+Hey Zane, I really like that you saved your plots as images in.png form. This really makes it easy to access the images separately from the code script itself.
+I also really like how your histogram looks like. By specifying bins=50, the bars appear distinct from one another and it's very easy to interpet.
+
+#Tip for improvement
+
+I would recommend importing all the necessary packages and libraries at the beginning of your script. This keeps all the imports in one place and makes it easier for others to identify which libraries are required to run your code. 
